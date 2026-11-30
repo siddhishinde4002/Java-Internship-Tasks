@@ -1,17 +1,19 @@
-# Task 1 — Introduction to Full Stack Development
+# Java Internship Tasks 
 
-This task covers the foundational concepts, architecture, and workflow of Full Stack Web Development, focusing on how the frontend, backend, and database layers interact to build complete web applications.
+This repository contains my daily theoretical notes, Java practice programs, and console mini-applications completed during my Java Full Stack Internship.
 
-## Topics Covered
-- **Overview of Full Stack Development:** Understanding client-side, server-side, and database layers, along with the role of a Full Stack Developer.
-- **Client-Server Architecture:** How HTTP/HTTPS requests and responses flow between a web browser (client) and a web server.
-- **Frontend (Client-Side) Technologies:** Core building blocks including HTML, CSS, JavaScript, and modern UI frameworks.
-- **Backend (Server-Side) Technologies:** Business logic, server environments, APIs (REST), and Java-based backend fundamentals.
-- **Database Management:** Difference between relational (SQL) and non-relational (NoSQL) databases and how data persistence works.
-- **Development Tools & Version Control:** Role of IDEs, package/build tools, and Git/GitHub in team workflows.
+## Tasks Overview
 
-## Deliverable
-- `Task1_Full_Stack_Development.docx` — Theoretical study notes and conceptual answers covering full-stack architecture and technology stacks.
+| Task | Topic | File |
+| :--- | :--- | :--- |
+| **Task 1** | Introduction to Full Stack Development | `Task - 1.docx` |
+| **Task 2** | Java Programming Fundamentals | `Task - 2.docx` |
+| **Task 3** | Object-Oriented Programming (OOP) & Student Management Application | `Task - 3.docx` |
+| **Task 4** | Advanced Java (Collections, `ArrayList`, `HashMap`, Exception Handling, File Handling, Streams) & Data Processing App | `Task - 4.docx` |
+| **Task 5** | Git & GitHub Repository Setup, Version Control Workflow & Documentation | `README.md` |
 
-## Key Takeaway
-Full stack development connects user-facing interfaces with server-side logic and structured data storage through well-defined APIs, allowing an application to function seamlessly end to end
+## Key Concepts Practiced
+- **Full Stack Architecture:** Client-server model, frontend/backend/database layers, and REST workflow.
+- **Core Java & OOP:** Variables, control flow, methods, classes, objects, constructors, encapsulation, inheritance, polymorphism, abstraction, and access modifiers.
+- **Advanced Java:** `ArrayList`, `HashMap`, custom sorting, exception handling (`try-catch`), file I/O basics, and Java Streams.
+- **Version Control:** GitHub repository management, commits, branching basics, and Markdown documentation.
